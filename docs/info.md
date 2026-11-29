@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Standard 4-bit counter with CLK, CLR, CE, and 4 LOAD inputs attached to a 7-segment driver.
 
 ## How to test
 
-Explain how to use your project
+Test by driving CLK with a 10 Hz CLK signal while CE is HI and check if a 7-segment display counts up.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+List external hardware used in your project (e.g. PMOD, LED display, etc), if any: An 7-Segment LED Display is used.
