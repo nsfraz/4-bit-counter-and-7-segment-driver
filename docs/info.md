@@ -17,4 +17,4 @@ Test by driving CLK with a 10 Hz CLK signal while CE is HI and check if a 7-segm
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any: An 7-Segment LED Display is used.
+An 7-Segment LED Display is used.
